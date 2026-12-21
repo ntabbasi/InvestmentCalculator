@@ -1,19 +1,32 @@
+import updateTable from '../Calculations/updateTable';
 import './table.css';
 
 export default function(){
+
+  const{
+    initialInvestment,
+    handleInitialInvestment,
+    annualInvestment,
+    handleAnnualInvestment,
+    expectedReturn,
+    handleExpectedReturn,
+    duration,
+    handleDuration
+  } = updateTable();
+
     return(
     <div className='investTable'>
       <div className='top'>
         <div>
           <label>INITIAL INVESTMENT</label>
           <br/>
-          <input type="number" defaultValue={10000} />
+          <input type="number" value={initialInvestment} onChange={handleInitialInvestment} />
         </div>
 
         <div>
           <label>ANNUAL INVESTMENT</label>
           <br/>
-          <input type="number" defaultValue={300} />
+          <input type="number" value={annualInvestment} onChange={handleAnnualInvestment} />
         </div>
       </div>
       
@@ -22,13 +35,13 @@ export default function(){
         <div>
           <label>EXPECTED RETURN</label>
           <br/>
-          <input type="number" defaultValue={5.5} />
+          <input type="number" value={expectedReturn} onChange={handleExpectedReturn} />
         </div>
 
         <div>
           <label>DURATION</label>
           <br/>
-          <input type="number" defaultValue={12} />
+          <input type="number" value={duration} onChange={handleDuration} />
         </div>
       </div>
 
