@@ -3,6 +3,7 @@ export default function calculate(
     expectedReturn, duration ){
         let investmentValue = initialInvestment;
         let yearlyInterest = 0;
+        let totalInterest = 0;
         let investedCapital = initialInvestment;
         let results = [];
         
