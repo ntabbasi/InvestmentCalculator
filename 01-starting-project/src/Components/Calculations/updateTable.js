@@ -41,6 +41,7 @@ export default function updateTable(){
         expectedReturn,
         handleExpectedReturn,
         duration,
-        handleDuration
+        handleDuration,
+        results
     };
 }
