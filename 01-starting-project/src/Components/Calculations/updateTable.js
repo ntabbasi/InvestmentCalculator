@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import calculate from './calculations';
 
 export default function updateTable(){
     const [initialInvestment, setInitialInvestment] = useState(10000);
@@ -22,6 +23,16 @@ export default function updateTable(){
         setDuration(Number(event.target.value));
         console.log("Duration", Number(event.target.value));
     }
+
+
+    const results = calculate(
+        initialInvestment,
+        annualInvestment,
+        expectedReturn, 
+        duration
+    );
+    console.table(results);
+
     return{
         initialInvestment,
         handleInitialInvestment,
