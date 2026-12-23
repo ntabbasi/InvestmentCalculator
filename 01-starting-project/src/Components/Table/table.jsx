@@ -16,6 +16,14 @@ export default function(){
     results
   } = updateTable();
 
+let output;
+if (duration < 1 ){
+  output = <p>Invalid duration</p>
+}
+else{
+  output = <Results results = {results} />
+}
+
     return(
     <>
     <div className='investTable'>
@@ -48,7 +56,8 @@ export default function(){
         </div>
       </div>
     </div>
-    <Results results={results} />
+
+    {output}
     </>
     );
 }
